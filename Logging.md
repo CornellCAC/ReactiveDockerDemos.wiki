@@ -1,0 +1,1 @@
+`sbt "run" > ~/run_output.txt`  (you'll have to enter the right number to choose a class, probably a better way to do this)
